@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    image: josephmalcolm/unijoob:1.0
+    ports:
+      - "8080:3000"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - unijoob-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  unijoob-data:

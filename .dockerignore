@@ -1,0 +1,15 @@
+node_modules
+dist
+data
+docs
+.env
+.git
+.github
+.claude
+Dockerfile
+.dockerignore
+docker-compose.yml
+unijoob-stack.yml
+proxy
+docs/
+.claude/
