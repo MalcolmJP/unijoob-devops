@@ -11,7 +11,7 @@ export default function Hero({ courses, nextCourse }) {
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pb-16 pt-10 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:pb-24 lg:pt-16">
         <div>
           <p className="text-sm font-semibold text-brand">
-            {brand.tagline} · {brand.shortAddress}
+            {brand.tagline} · {brand.shortAddress} · v2 (CI/CD)
           </p>
           <h1 className="mt-4 text-4xl font-extrabold leading-[1.05] tracking-tight text-navy sm:text-5xl lg:text-6xl">
             Aprende uma <span className="text-brand">profissão</span> na prática.
